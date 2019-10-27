@@ -9,3 +9,5 @@ Template images can be created in Adobe Photoshop, Adobe Illustrator and Adobe I
 [[Installation]]
 
 [[Usage Guide]]
+
+[[Action List|List-of-Actions]]
