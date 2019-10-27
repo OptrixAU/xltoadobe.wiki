@@ -1,6 +1,6 @@
 To begin with, you will need two files - one Excel file containing your data, and one template file created in your [[compatible application|compatible applications]].
 
-Your Excel file should include one row for every card in your deck. 
+Your Excel file should include one row for every card in your deck, with the first column containing the unique name of your card.
 
 | Name        | Type           | Text  |
 | ------------- |:-------------:| -----:|
@@ -14,9 +14,9 @@ To make the file useful in XlToAdobe, you'll need to add two _header rows_ at th
 
 The first is the **Action** you would like to perform using the data in the column. For example, the [[Text action]] replaces text in your file.
 
-The second are parameters for that action. To again use the example of the _Text_ action, in Photoshop the parameter will be the name of the layer the text appears on. In Illustrator and InDesign, the parameter is the text that currently appears in the text object.
+The second are parameters for that action. To again use the example of the _Text_ action, in Photoshop the parameter will be the name of the layer the text appears on. In Illustrator and InDesign, the parameter is the text that currently appears in the text object. The entry for the action in this Wiki will describe the format for your parameters and the contents of the column.
 
-You can refer to the [[List of Actions]] for a complete list of options.
+You can refer to the [[List of Actions]] for a complete list of actions.
 
 ## Complete Example
 
