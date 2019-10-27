@@ -9,13 +9,9 @@ _Comment_ - This column does **nothing** and is used to hold information that ma
 ## Colour
 
 [[FillColour|FillColour Action]] - Change the fill colour of an object on a layer.
+
 [[ColourOverlay|ColourOverlay Action]] - Add a colour overlay on a layer.
 
 ## Layer Control
 
 [[OneLayerActive|OneLayerActive Action]] - Enable a single layer out of a group of layers, by name
-
-## Photoshop Actions
-
-[[Text|Text Action]] - Replace Text
-[[Text|Text Action]] 
