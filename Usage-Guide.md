@@ -1,0 +1,1 @@
+To begin with, you will need two files - one Excel file containing your data, and one template file created in your [[compatible application|compatible applications]].
