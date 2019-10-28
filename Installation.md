@@ -17,23 +17,6 @@ pip install xlrd
 ## Copy Files
 Create a directory on your computer, and download this project into it. Strictly speaking you only need the .py file, although the samples are useful if you are learning.
 
-## Prepare your Excel File & Template
+## Run It
 
-Check out our [[Usage Guide]] on how to create your Excel spreadsheet and template.
-
-## Run the app
-Finally, open a terminal or command-prompt window (_Windows Users: See this article [[https://www.thewindowsclub.com/how-to-open-command-prompt-from-right-click-menu]]_)
-
-The command is in the following format...
-
-```
-python xltoadobe.py <excelfile> <product>
-```
-
-So if you had an Excel file named MyDeck.xlsx (copied into the directory with your xmltoadobe.py file) and your template was drawn in Photoshop, you would write...
-
-```
-python xmltoadobe.py MyDeck photoshop
-```
-
-This would create the file **MyDeck.jsx** in the same folder as your Excel file. You would then open your template in Photoshop and run the script from **File | Scripts | Browse...** in the Photoshop menu.
+Next, you'll need to [[run the program|Running the Program]] or [[run the examples|Running the Examples]].
