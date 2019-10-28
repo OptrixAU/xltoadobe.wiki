@@ -14,4 +14,4 @@ Template images can be created in Adobe Photoshop, Adobe Illustrator and Adobe I
 
 [[ToDo]]
 
-[[Creating New Actions]]
+[[Adding More]]
