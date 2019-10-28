@@ -1,4 +1,6 @@
-XlToAdobe allows you to create your own actions, and ideally contribute them back to the project to extend the functionality for everyone.
+XlToAdobe allows you to create your own actions.
+
+If you **do** make one that might be useful to others, we encourage you to submit them back to the project so that more people can use it.
 
 You create new actions by adding Python classes to the directory named after the platform you are supporting. For example, **InDesign** actions should appear in the _indesign_ folder.
 
