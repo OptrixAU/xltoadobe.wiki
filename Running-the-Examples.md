@@ -1,6 +1,6 @@
 ## The Example
 
-The repository includes the game **Estate Sale** as an example. It has two files for each available platform.
+The repository includes the micro social card game **Estate Sale** as an example. It has two files for each available platform.
 
 ### Photoshop
 
