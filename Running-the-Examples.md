@@ -23,7 +23,7 @@ The repository includes the micro social card game **Estate Sale** as an example
 You run the example with the following command....
 
 ```
-python xmltoadobe.py EstateSale_PS photoshop
+python exceltoadobe.py EstateSale_PS photoshop
 ```
 
 This produces _EstateSale_PS.jsx_, which you can run from Photoshop.
