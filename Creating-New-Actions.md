@@ -10,7 +10,7 @@ This will be created in **indesign/paragraphstyle.py**.
 
 ## Creating the Class
 
-In the file, we define our class, which is called **_ActionName_ScriptGen**.
+In the file, we define our class, which is called _ActionName_**ScriptGen**.
 
 ```
 class ParagraphStyleScriptGen:
@@ -28,7 +28,14 @@ class ParagraphStyleScriptGen:
 
 In this case, the steps required are fairly easy.
 
-We store the name of the layer the user wants to interact with in the __init__ code.
+The Javascript to change the paragraph style of a specific layer (in this case, 'MyLayer') is below...
+
+```
+var lyr = app.activeDocument.layers.item('MyLayer');
+lyr.textFrames[0].appliedParagraphStyle=app.activeDocument.paragraphStyles.item('MyParagraphStyle');
+```
+
+First, we store the name of the layer the user wants to interact with in the __init__ code, with ``self.layername = args;``
 
 Finally, in **GenerateScript**, we return the new Javascript we want to add to the overall script file.
 
