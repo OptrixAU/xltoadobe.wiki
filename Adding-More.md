@@ -1,0 +1,1 @@
+You can extend the tool by [[Creating New Actions]] or [[Adding New Platforms]].
